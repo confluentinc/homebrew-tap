@@ -5,20 +5,20 @@
 class Cli < Formula
   desc "CLI for Confluent Cloud and Confluent Platform"
   homepage "https://docs.confluent.io/confluent-cli/current/overview.html"
-  version "4.84.0"
+  version "4.85.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://packages.confluent.io/confluent-cli/archives/4.84.0/confluent_darwin_amd64_disableupdates.tar.gz"
-      sha256 "9344bfe20dbbe7694112a8d2f9c9caa5d9cc3165dd170db04ab502dc91c0252f"
+      url "https://packages.confluent.io/confluent-cli/archives/4.85.0/confluent_darwin_amd64_disableupdates.tar.gz"
+      sha256 "08cf047ac16f494e4ca07180e916dc955bde7308c5263bb88dd856a62cfccfd2"
 
       def install
         bin.install "confluent"
       end
     end
     if Hardware::CPU.arm?
-      url "https://packages.confluent.io/confluent-cli/archives/4.84.0/confluent_darwin_arm64_disableupdates.tar.gz"
-      sha256 "c8861cfc0931cf698ec9fdfa8547b310f04e2f533442e0406b7051f96f02fc97"
+      url "https://packages.confluent.io/confluent-cli/archives/4.85.0/confluent_darwin_arm64_disableupdates.tar.gz"
+      sha256 "0467d3ff3c335f7e0c547bfb2e51fb5e570949b475f508fbef7ab25886792f4e"
 
       def install
         bin.install "confluent"
@@ -28,15 +28,15 @@ class Cli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://packages.confluent.io/confluent-cli/archives/4.84.0/confluent_linux_amd64_disableupdates.tar.gz"
-      sha256 "9ad92873ef1684a4b0961929e9d98780023eb233db35ed7afa2a3ddbc72620aa"
+      url "https://packages.confluent.io/confluent-cli/archives/4.85.0/confluent_linux_amd64_disableupdates.tar.gz"
+      sha256 "02bbcb11138bedc84d9c34124cf22bfee5cc48ebee936f1991fb562db4522b29"
       def install
         bin.install "confluent"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://packages.confluent.io/confluent-cli/archives/4.84.0/confluent_linux_arm64_disableupdates.tar.gz"
-      sha256 "3f692f737b2a2faf2d812a477a1ba0ead78099057974ba9f9905f133eeb82740"
+      url "https://packages.confluent.io/confluent-cli/archives/4.85.0/confluent_linux_arm64_disableupdates.tar.gz"
+      sha256 "7eb9bda24936742bc49188782dd1624a4e5fa2f9a6edd51032df5f7ecf9796a3"
       def install
         bin.install "confluent"
       end
