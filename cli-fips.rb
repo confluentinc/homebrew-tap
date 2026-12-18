@@ -5,20 +5,20 @@
 class CliFips < Formula
   desc "CLI for Confluent Cloud and Confluent Platform"
   homepage "https://docs.confluent.io/confluent-cli/current/overview.html"
-  version "4.84.0"
+  version "4.85.0"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://packages.confluent.io/confluent-cli/archives/4.84.0/confluent-fips_darwin_amd64_disableupdates.tar.gz"
-    sha256 "9ee3d5329c8a836459b3287e14eaee5506d4f205291bc1eb2c5f62ed00086e00"
+    url "https://packages.confluent.io/confluent-cli/archives/4.85.0/confluent-fips_darwin_amd64_disableupdates.tar.gz"
+    sha256 "f3cb71aefc51958f957472c22dcb7666a6ca199b3073c42e2e6f7ab936490b68"
 
     def install
       bin.install "confluent"
     end
   end
   if Hardware::CPU.arm?
-    url "https://packages.confluent.io/confluent-cli/archives/4.84.0/confluent-fips_darwin_arm64_disableupdates.tar.gz"
-    sha256 "3eb3d3975b969c4a9594cc5d7735870b26fab68bfd816c9c9469678bfe57e004"
+    url "https://packages.confluent.io/confluent-cli/archives/4.85.0/confluent-fips_darwin_arm64_disableupdates.tar.gz"
+    sha256 "6522dda3cfc26a65b66e541f61f4e35cdcf8a8823081ea5333ec14a3f71727de"
 
     def install
       bin.install "confluent"
